@@ -1,6 +1,6 @@
 # Metal's Reflection Utility
 
-Metal framework comes with a little known feature that provides type data about what input do metal functions expect. This seems trivial since the developer, who has access to .metal source code, can easily come up with a 'native' argument binding solution without needing deeper understanding.
+Metal framework comes with a little known feature that provides type data about what input do metal functions expect. This seems trivial since the developer, who has access to .metal source code, can easily come up with a 'native' argument binding solution without needing much assistance.
 
 But it's not that simple. 
 Without knowing the unwritten rules of Metal binding it is difficult to handle a case like:
